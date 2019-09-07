@@ -1,6 +1,6 @@
 ***
 
-| 账号1: | 4ssgit@Gmail.com | 密码: | 4ssGit1234 | 
+| 账号1: | 4ssgit@Gmail.com | 密码: | 4ssGit1234 | 已下载Shadowrocket小火箭
 
 
 
