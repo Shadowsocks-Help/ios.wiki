@@ -1,1 +1,1 @@
-苹果美区账号 APPLE ID 免费账号共享
+[苹果美区账号 APPLE ID 免费账号共享](https://shadowsocks-help.github.io/Shadowsocks/appleid.html)
